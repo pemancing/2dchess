@@ -1,0 +1,17 @@
+# constants.py
+
+WIDTH, HEIGHT = 1200, 800
+BOARD_WIDTH = 800
+PANEL_WIDTH = 400
+ROWS, COLS = 8, 8
+SQUARE_SIZE = BOARD_WIDTH // COLS
+
+# Warna (RGB)
+BOARD_LIGHT = (238, 238, 210)
+BOARD_DARK = (118, 150, 86)
+PANEL_BG = (40, 40, 40)
+HIGHLIGHT_COLOR = (186, 202, 68)
+CHECK_HIGHLIGHT_COLOR = (255, 0, 0, 150)
+
+# Nilai Pion
+PIECE_SCORES = {'k': 0, 'q': 9, 'r': 5, 'b': 3, 'n': 3, 'p': 1}
